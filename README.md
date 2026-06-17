@@ -1,5 +1,7 @@
 # Economía de la Salud — Repositorio de reproducibilidad
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20735114.svg)](https://doi.org/10.5281/zenodo.20735114)
+
 Código abierto y materiales suplementarios del libro **«Economía de la Salud —
 Marco analítico y aplicaciones al sistema peruano y latinoamericano»** (Pinedo
 Reátegui, Valdez Barrueta y Ruiz Avellaneda, 2026).
@@ -11,7 +13,7 @@ canónica). Su propósito es que cualquier lector, investigador o agencia pueda
 **verificar, modificar y adaptar** los cálculos —la condición de reproducibilidad
 que el libro defiende como exigencia metodológica.
 
-> **DOI (Zenodo):** `[DOI de Zenodo — pendiente]`
+> **DOI (Zenodo):** [10.5281/zenodo.20735114](https://doi.org/10.5281/zenodo.20735114)
 
 ## Estructura
 
@@ -95,9 +97,11 @@ indicadores agregados directamente de APIs públicas.
 | INEI — Censo 2017, IPC | cap15, cap16 (constantes) | https://www.inei.gob.pe/ |
 
 > *Nota (SINADEF):* al cierre de esta edición, el portal de SINADEF muestra la información de
-> defunciones generales temporalmente deshabilitada por el cierre del SINADEF; consultar el enlace
-> para su disponibilidad. El análisis usa un *snapshot* local que provee el lector en
-> `datos/cap15/sinadef/`; el repositorio no descarga SINADEF en vivo.
+> defunciones generales temporalmente deshabilitada por el cierre del SINADEF. Como el portal ya no
+> permite la descarga, el *snapshot* usado en el análisis (general de defunciones, 2017–2024;
+> descargado el 2026-05-24) se ha depositado en Zenodo con fines de preservación, bajo licencia
+> ODC-BY y atribución a MINSA-SINADEF: https://doi.org/10.5281/zenodo.20735474 . El lector lo coloca
+> en `datos/cap15/sinadef/`; el repositorio no descarga SINADEF en vivo.
 
 ## Cómo ejecutar
 
@@ -124,7 +128,7 @@ escriben en `resultados/`.
 > Pinedo Reátegui, G., Valdez Barrueta, E. F. y Ruiz Avellaneda, P. M. (2026).
 > *Economía de la Salud — Marco analítico y aplicaciones al sistema peruano y
 > latinoamericano* [código y materiales de reproducibilidad].
-> DOI: `[DOI de Zenodo — pendiente]`
+> DOI: https://doi.org/10.5281/zenodo.20735114
 
 ## Licencia
 
