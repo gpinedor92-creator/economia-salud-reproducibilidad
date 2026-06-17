@@ -1,0 +1,17 @@
+# Dependencias de terceros de los scripts de reproducibilidad del libro.
+# Derivadas de los `import` de los 23 scripts de codigo/python/ (se excluyen la
+# stdlib y el modulo local `config`). Pisos `>=` minimos compatibles.
+#
+# Piso de Python: >= 3.10
+#   cap04_caja_enaho.py usa uniones de tipo PEP 604 (`X | Y`) en anotaciones
+#   evaluadas en runtime (sin `from __future__ import annotations`), que exigen
+#   Python 3.10+. No se detectaron features de 3.11/3.12 (sin walrus extra,
+#   match/case, except*, tomllib, type-statement, etc.).
+
+numpy>=1.26          # 18 scripts (calculo numerico; base de casi todos)
+pandas>=2.0          # 11 scripts (cap02, cap04, cap06, cap07, cap09 x3, cap13-16)
+matplotlib>=3.8      # 9 scripts (figuras de cap02/03/04/07 y cap15)
+pyreadstat>=1.2      # 9 scripts (lectura de .sav ENAHO/ENDES)
+statsmodels>=0.14    # 3 scripts (cap09_ci_hi_utilizacion, cap13, cap14)
+requests>=2.31       # 1 script  (cap02_caja_endes: descarga ENDES)
+scipy>=1.11          # 1 script  (cap14_caja_sis_did)

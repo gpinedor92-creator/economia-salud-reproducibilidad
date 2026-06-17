@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datos del lector y descargas/caché (no se redistribuyen)
+datos/**
+!datos/.gitkeep
+!datos/LEEME.md
+
+# Salidas generadas (se regeneran al ejecutar)
+resultados/**
+!resultados/.gitkeep
+
+# Respaldos de trabajo (no publicar)
+_backup-*/
+
+# Sistema
+.DS_Store
+Thumbs.db
