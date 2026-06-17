@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Si utiliza este software o sus materiales complementarios, por favor cítelos como se indica a continuación."
+title: "Materiales de reproducibilidad de «Economía de la Salud: marco analítico y aplicaciones al sistema peruano y latinoamericano»"
+abstract: >-
+  Código y materiales complementarios para reproducir las cajas de cómputo y las
+  figuras del libro «Economía de la Salud». Reúne 23 scripts en Python,
+  organizados por capítulo, que regeneran cada resultado a partir de los
+  microdatos oficiales que el lector obtiene de sus fuentes —entre ellas la ENAHO
+  y la ENDES del INEI, el SINADEF del MINSA, el SIAF del MEF, los World
+  Development Indicators del Banco Mundial y la Global Health Expenditure Database
+  de la OMS—. El repositorio no redistribuye microdatos. Licencias: MIT para el
+  código; CC-BY-4.0 para los datos de soporte, los suplementos y la documentación.
+type: software
+authors:
+  - given-names: "Ghandi"
+    family-names: "Pinedo Reátegui"
+  - given-names: "Edinsson Fausto"
+    family-names: "Valdez Barrueta"
+  - given-names: "Pedro Miguel"
+    family-names: "Ruiz Avellaneda"
+license: MIT
+repository-code: "https://github.com/gpinedor92-creator/economia-salud-reproducibilidad"
+url: "https://github.com/gpinedor92-creator/economia-salud-reproducibilidad"
+version: "1.0.0"
+date-released: "2026-06-17"
+keywords:
+  - "economía de la salud"
+  - "reproducibilidad"
+  - "Perú"
+  - "América Latina"
+  - "Python"
+  - "salud pública"
